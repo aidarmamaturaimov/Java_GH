@@ -1,0 +1,21 @@
+
+public class Class2 {
+
+	public static void main(String[] args) {
+		
+		double d1 = 184.6;
+		double d2 = 10.45;
+		
+		float a = 1;
+		float b = 3;
+		
+		System.out.println("Round off for d1: "+Math.round(d1));
+		
+		System.out.println("Round off for d1: "+Math.round(d2));
+		
+		System.out.println(a/b);
+
+
+	}
+
+}

@@ -1,0 +1,27 @@
+INDEX VERSION 1.131+/Users/aidarmamaturaimov/eclipse-workspace/.metadata/.plugins/org.eclipse.jdt.core
+2078267704.index
+1739027181.index
+2241251494.index
+3927250363.index
+1755166338.index
+160938842.index
+3537959089.index
+309081856.index
+850188618.index
+2428320899.index
+236483327.index
+1783122848.index
+3601336504.index
+2002037945.index
+4170697553.index
+1865797976.index
+402870521.index
+647892972.index
+3735877605.index
+1311205055.index
+1773890120.index
+1796994250.index
+466385382.index
+1984377756.index
+4118765929.index
+2188923391.index
